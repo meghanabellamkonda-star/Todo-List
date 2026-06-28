@@ -58,7 +58,7 @@ app.put('/edit-items',(req,res)=>{
 const db=mysql.createConnection({
     host:"localhost",
     user:"root",
-    password:"meghana05.@",
+    password:"///////",
     database:"todolist"
 });
 db.connect((err,result)=>{
